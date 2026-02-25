@@ -1,0 +1,105 @@
+====================================================================================================
+INTEGRATED TTA EVALUATION LOG
+Target: gdph
+Selected Methods: steering_tta
+Start Time: 2025-11-13 08:35:54
+====================================================================================================
+
+####################################################################################################
+# METHOD: SOURCE
+####################################################################################################
+Start time: 08:35:54
+
+[Configuration]
+  Source model - no adaptation
+[Batch   0] Size= 8, Acc=1.000, Prob=0.121
+[Batch   1] Size= 8, Acc=1.000, Prob=0.088
+[Batch   2] Size= 8, Acc=1.000, Prob=0.098
+[Batch  20] Size= 8, Acc=1.000, Prob=0.065
+[Batch  40] Size= 8, Acc=0.875, Prob=0.220
+[Batch  60] Size= 8, Acc=1.000, Prob=0.108
+[Batch  80] Size= 8, Acc=0.875, Prob=0.135
+[Batch 100] Size= 8, Acc=1.000, Prob=0.209
+[Batch 120] Size= 8, Acc=0.625, Prob=0.670
+[Batch 140] Size= 8, Acc=0.500, Prob=0.574
+[Batch 160] Size= 8, Acc=0.625, Prob=0.635
+[Batch 180] Size= 8, Acc=0.250, Prob=0.380
+[Batch 200] Size= 8, Acc=0.625, Prob=0.576
+[Batch 220] Size= 8, Acc=0.125, Prob=0.285
+[Batch 240] Size= 8, Acc=0.250, Prob=0.280
+[Batch 260] Size= 8, Acc=1.000, Prob=0.861
+[Batch 280] Size= 8, Acc=0.750, Prob=0.659
+[Batch 300] Size= 5, Acc=1.000, Prob=0.955
+
+--------------------------------------------------------------------------------
+[FINAL RESULTS]
+  AUROC: 0.7785
+  AUPRC: 0.8512
+  F1: 0.6181
+  ACCURACY: 0.6249
+  ECE: 0.2509
+
+[vs SOURCE]
+  auroc_diff: +0.0000
+  auprc_diff: +0.0000
+  f1_diff: +0.0000
+  accuracy_diff: +0.0000
+  ece_diff: +0.0000
+
+####################################################################################################
+# METHOD: STEERING_TTA
+####################################################################################################
+Start time: 08:36:29
+
+[Configuration]
+  Steering Strength: 0.04
+  Domain Shift Threshold: 0.45
+[Batch   0] Size= 8, Acc=1.000, Prob=0.121
+[Batch   1] Size= 8, Acc=1.000, Prob=0.088
+[Batch   2] Size= 8, Acc=1.000, Prob=0.098
+[Batch  20] Size= 8, Acc=1.000, Prob=0.065
+[Batch  40] Size= 8, Acc=0.875, Prob=0.220
+[Batch  60] Size= 8, Acc=1.000, Prob=0.108
+[Batch  80] Size= 8, Acc=0.875, Prob=0.135
+[Batch 100] Size= 8, Acc=1.000, Prob=0.209
+[Batch 120] Size= 8, Acc=0.625, Prob=0.670
+[Batch 140] Size= 8, Acc=0.500, Prob=0.574
+[Batch 160] Size= 8, Acc=0.625, Prob=0.635
+[Batch 180] Size= 8, Acc=0.250, Prob=0.380
+[Batch 200] Size= 8, Acc=0.625, Prob=0.576
+[Batch 220] Size= 8, Acc=0.125, Prob=0.285
+[Batch 240] Size= 8, Acc=0.250, Prob=0.280
+[Batch 260] Size= 8, Acc=1.000, Prob=0.861
+[Batch 280] Size= 8, Acc=0.750, Prob=0.659
+[Batch 300] Size= 5, Acc=1.000, Prob=0.955
+
+--------------------------------------------------------------------------------
+[FINAL RESULTS]
+  AUROC: 0.7785
+  AUPRC: 0.8512
+  F1: 0.6181
+  ACCURACY: 0.6249
+  ECE: 0.2509
+
+[vs SOURCE]
+  auroc_diff: +0.0000
+  auprc_diff: +0.0000
+  f1_diff: +0.0000
+  accuracy_diff: +0.0000
+  ece_diff: +0.0000
+
+====================================================================================================
+SINGLE METHOD ANALYSIS - STEERING_TTA
+====================================================================================================
+
+[Performance Summary]
+  AUROC: 0.7785 (vs Source: +0.0000)
+  AUPRC: 0.8512 (vs Source: +0.0000)
+  F1: 0.6181 (vs Source: +0.0000)
+  ACCURACY: 0.6249 (vs Source: +0.0000)
+  ECE: 0.2509 (vs Source: +0.0000)
+
+====================================================================================================
+Log file: results/ablations/abl4_strength_004/debug_logs/integrated_gdph_steering_tta_20251113_083554.txt
+End Time: 2025-11-13 08:37:59
+====================================================================================================

@@ -1,0 +1,93 @@
+MODEL:
+  ARCH: "resnet50"
+  CHECKPOINT: "/data_local/code/tta_study/dataset/weights/baseline_Resnet50_busi.pth"
+
+DATA:
+  DATASET: "ultrasound"
+  SOURCE_DIR_1: "/data_local/code/tta_study/dataset/source_image/busi"
+  SOURCE_DIR_2: "/data_local/code/tta_study/dataset/source_image/quambi"
+  TARGET_DIR: "/data_local/code/tta_study/dataset/Image/"
+  NUM_CLASSES: 1
+  IMG_SIZE: 224
+
+CORRUPTION:
+  DATASET: "ultrasound"
+  TYPE: "test"
+
+SETTING: "continual"
+
+OPTIM:
+  METHOD: "Adam"
+  LR: 0.001
+  BETA: 0.9
+  WEIGHT_DECAY: 0.0
+  STEPS: 1
+
+TEST:
+  BATCH_SIZE: 32
+  NUM_WORKERS: 4
+  N_AUGMENTATIONS: 32      # 원본: 32
+
+M_TEACHER:
+  MOMENTUM: 0.999           # 원본: 0.999
+
+BN:
+  ALPHA: 0.1
+
+# =============================================================================
+# TENT (Wang et al., ICLR 2021)
+# =============================================================================
+TENT:
+  LR: 0.001                 # 원본: 0.001
+
+# =============================================================================
+# CoTTA (Wang et al., CVPR 2022)
+# =============================================================================
+COTTA:
+  LR: 0.001                 # 원본: 0.001
+  RST: 0.001                # 원본: 0.001
+  AP: 0.1                   # 원본: 0.1
+
+# =============================================================================
+# EATA (Niu et al., ICML 2022)
+# Binary classification용 margin 계수 추가
+# =============================================================================
+EATA:
+  LR: 0.00025               # 원본: 0.00025
+  E_MARGIN_COEFF: 0.4       # Binary 적응: margin = coeff * log(2)
+  D_MARGIN: 0.05            # 원본: 0.05
+  FISHER_ALPHA: 2000.0      # 원본: 2000.0
+  NUM_SAMPLES: 2000
+
+# =============================================================================
+# SAR (Niu et al., ICLR 2023)
+# Binary classification용 margin 계수 추가
+# =============================================================================
+SAR:
+  LR: 0.00025               # 원본: 0.00025
+  RHO: 0.05                 # 원본: 0.05
+  MARGIN_E0_COEFF: 0.4      # Binary 적응: margin = coeff * log(K)
+  RESET_CONSTANT_EM: 0.2    # 원본: 0.2
+
+# =============================================================================
+# DLTTA (IEEE TMI 2022)
+# =============================================================================
+DLTTA:
+  LR: 0.001                 # 원본: 0.001
+  BETA: 0.9                 # 원본: 0.9
+  MEMORY_SIZE: 800          # 원본: 800
+  K_NEIGHBORS: 4            # 원본: 4
+  TEMPERATURE: 2.0          # 원본: 2.0
+
+# =============================================================================
+# UncertaintySteeringVectorTTA (Your method)
+# =============================================================================
+UncertaintySteeringVectorTTA:
+  STEERING_STRENGTH: 0.55
+  DOMAIN_SHIFT_THRESHOLD: 0.3
+  START_STAGE: 'layer3'
+  VERBOSE_LOGGING: True
+  EMA_MOMENTUM: 0.9
+  QUANTILE_LOW: 0.25
+  QUANTILE_HIGH: 0.7
+  DISTANCE_WEIGHT: 0.6

@@ -1,0 +1,6 @@
+component,auroc,diff_source,diff_full,contribution
+w/o LayerSel,0.7484,-0.0131,-0.0431,0.0431
+w/o Distance,0.7614,0.0000,-0.0301,0.0301
+w/o EMA,0.7781,0.0167,-0.0134,0.0134
+w/o OOD,0.7831,0.0217,-0.0084,0.0084
+w/o Selective,0.7915,0.0301,0.0000,0.0000

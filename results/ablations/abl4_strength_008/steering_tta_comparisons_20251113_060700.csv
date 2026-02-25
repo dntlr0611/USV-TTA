@@ -1,0 +1,5 @@
+target,method,seed,mean_prob_change,max_prob_change,pred_changes,accuracy_diff,auroc_diff,auprc_diff,f1_diff,ece_diff,improvements,degradations
+breast,steering_tta,42,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0
+gdph,steering_tta,42,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0
+ajmc,steering_tta,42,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0
+bus-bra,steering_tta,42,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0

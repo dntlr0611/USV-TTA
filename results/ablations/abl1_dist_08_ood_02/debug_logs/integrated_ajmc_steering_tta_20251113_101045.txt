@@ -1,0 +1,95 @@
+====================================================================================================
+INTEGRATED TTA EVALUATION LOG
+Target: ajmc
+Selected Methods: steering_tta
+Start Time: 2025-11-13 10:10:45
+====================================================================================================
+
+####################################################################################################
+# METHOD: SOURCE
+####################################################################################################
+Start time: 10:10:45
+
+[Configuration]
+  Source model - no adaptation
+[Batch   0] Size= 8, Acc=1.000, Prob=0.238
+[Batch   1] Size= 8, Acc=0.750, Prob=0.358
+[Batch   2] Size= 8, Acc=1.000, Prob=0.164
+[Batch  20] Size= 8, Acc=1.000, Prob=0.173
+[Batch  40] Size= 8, Acc=1.000, Prob=0.064
+[Batch  60] Size= 8, Acc=0.875, Prob=0.200
+[Batch  80] Size= 8, Acc=0.375, Prob=0.352
+[Batch 100] Size= 8, Acc=0.875, Prob=0.731
+[Batch 120] Size= 8, Acc=0.375, Prob=0.410
+[Batch 140] Size= 8, Acc=0.625, Prob=0.576
+[Batch 160] Size= 8, Acc=0.125, Prob=0.376
+[Batch 180] Size= 8, Acc=0.375, Prob=0.395
+[Batch 200] Size= 8, Acc=0.250, Prob=0.299
+
+--------------------------------------------------------------------------------
+[FINAL RESULTS]
+  AUROC: 0.7592
+  AUPRC: 0.8587
+  F1: 0.5177
+  ACCURACY: 0.5533
+  ECE: 0.3219
+
+[vs SOURCE]
+  auroc_diff: +0.0000
+  auprc_diff: +0.0000
+  f1_diff: +0.0000
+  accuracy_diff: +0.0000
+  ece_diff: +0.0000
+
+####################################################################################################
+# METHOD: STEERING_TTA
+####################################################################################################
+Start time: 10:11:07
+
+[Configuration]
+  Steering Strength: 0.16
+  Domain Shift Threshold: 0.3
+[Batch   0] Size= 8, Acc=1.000, Prob=0.235
+[Batch   1] Size= 8, Acc=0.875, Prob=0.289
+[Batch   2] Size= 8, Acc=1.000, Prob=0.163
+[Batch  20] Size= 8, Acc=1.000, Prob=0.155
+[Batch  40] Size= 8, Acc=1.000, Prob=0.064
+[Batch  60] Size= 8, Acc=1.000, Prob=0.159
+[Batch  80] Size= 8, Acc=0.250, Prob=0.304
+[Batch 100] Size= 8, Acc=0.875, Prob=0.711
+[Batch 120] Size= 8, Acc=0.375, Prob=0.399
+[Batch 140] Size= 8, Acc=0.625, Prob=0.585
+[Batch 160] Size= 8, Acc=0.125, Prob=0.391
+[Batch 180] Size= 8, Acc=0.375, Prob=0.410
+[Batch 200] Size= 8, Acc=0.250, Prob=0.291
+
+--------------------------------------------------------------------------------
+[FINAL RESULTS]
+  AUROC: 0.7745
+  AUPRC: 0.8712
+  F1: 0.5163
+  ACCURACY: 0.5562
+  ECE: 0.3278
+
+[vs SOURCE]
+  auroc_diff: +0.0153
+  auprc_diff: +0.0126
+  f1_diff: -0.0014
+  accuracy_diff: +0.0029
+  ece_diff: +0.0059
+
+====================================================================================================
+SINGLE METHOD ANALYSIS - STEERING_TTA
+====================================================================================================
+
+[Performance Summary]
+  AUROC: 0.7745 (vs Source: +0.0153)
+  AUPRC: 0.8712 (vs Source: +0.0126)
+  F1: 0.5163 (vs Source: -0.0014)
+  ACCURACY: 0.5562 (vs Source: +0.0029)
+  ECE: 0.3278 (vs Source: +0.0059)
+
+====================================================================================================
+Log file: results/ablations/abl1_dist_08_ood_02/debug_logs/integrated_ajmc_steering_tta_20251113_101045.txt
+End Time: 2025-11-13 10:12:59
+====================================================================================================

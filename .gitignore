@@ -1,0 +1,21 @@
+# Model weights (too large for GitHub)
+dataset/weights/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code
+.claude/
+.omc/

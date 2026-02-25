@@ -1,0 +1,290 @@
+{
+  "ajmc": {
+    "source": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 31.978884090979896,
+      "total_time_s": 1.7268597409129143,
+      "final_auroc": 0.7582958196948475,
+      "auroc_std": 0.022668721778295903,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "tent": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 78.46566758773945,
+      "total_time_s": 4.23714604973793,
+      "final_auroc": 0.7714337075958564,
+      "auroc_std": 0.01679516137464888,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "cotta": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 146.20507729274254,
+      "total_time_s": 7.895074173808098,
+      "final_auroc": 0.7652093148673853,
+      "auroc_std": 0.013470867748008895,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "sar": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 158.82090044518313,
+      "total_time_s": 8.576328624039888,
+      "final_auroc": 0.7638206236377119,
+      "auroc_std": 0.014497282122802806,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "eata": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 33.03684652955444,
+      "total_time_s": 1.7839897125959396,
+      "final_auroc": 0.7596680323878149,
+      "auroc_std": 0.013833820890331298,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "steering_tta": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 65.54342413114176,
+      "total_time_s": 3.5393449030816555,
+      "final_auroc": 0.7819814691364497,
+      "auroc_std": 0.022249647999147703,
+      "avg_uncertainty": 0.3344152354531818,
+      "steering_rate": 1.0
+    },
+    "dltta": {
+      "total_samples": 1728,
+      "total_batches": 54,
+      "avg_batch_time_ms": 337.32385767830743,
+      "total_time_s": 18.2154883146286,
+      "final_auroc": 0.7718681417453765,
+      "auroc_std": 0.015381901920295881,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    }
+  },
+  "breast": {
+    "source": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 26.611945991005218,
+      "total_time_s": 0.18628362193703651,
+      "final_auroc": 0.7867374452308729,
+      "auroc_std": 0.0366490602668208,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "tent": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 76.95059105753899,
+      "total_time_s": 0.5386541374027729,
+      "final_auroc": 0.8040950455005055,
+      "auroc_std": 0.027891752668356005,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "cotta": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 146.0678396480424,
+      "total_time_s": 1.0224748775362968,
+      "final_auroc": 0.8072126727334007,
+      "auroc_std": 0.0251376345581648,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "sar": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 157.52374327608518,
+      "total_time_s": 1.1026662029325962,
+      "final_auroc": 0.7989551735760027,
+      "auroc_std": 0.027749487776706848,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "eata": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 36.100368946790695,
+      "total_time_s": 0.25270258262753487,
+      "final_auroc": 0.7987023929895518,
+      "auroc_std": 0.02726346574903999,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "steering_tta": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 64.99874112861497,
+      "total_time_s": 0.4549911879003048,
+      "final_auroc": 0.8004718570947085,
+      "auroc_std": 0.047669688043634986,
+      "avg_uncertainty": 0.33351863282067434,
+      "steering_rate": 1.0
+    },
+    "dltta": {
+      "total_samples": 224,
+      "total_batches": 7,
+      "avg_batch_time_ms": 147.28987589478493,
+      "total_time_s": 1.0310291312634945,
+      "final_auroc": 0.800808897876643,
+      "auroc_std": 0.02870725085739723,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    }
+  },
+  "bus-bra": {
+    "source": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 26.54045813813292,
+      "total_time_s": 1.5393465720117092,
+      "final_auroc": 0.7224893629422393,
+      "auroc_std": 0.0242470234308374,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "tent": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 77.19672452016123,
+      "total_time_s": 4.477410022169352,
+      "final_auroc": 0.7258599723410005,
+      "auroc_std": 0.025328426825230132,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "cotta": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 146.39498595276785,
+      "total_time_s": 8.490909185260534,
+      "final_auroc": 0.7789465736222161,
+      "auroc_std": 0.013425195264037348,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "sar": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 157.8824780881405,
+      "total_time_s": 9.157183729112148,
+      "final_auroc": 0.781087231821626,
+      "auroc_std": 0.015481029570940552,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "eata": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 32.05324124930234,
+      "total_time_s": 1.8590879924595356,
+      "final_auroc": 0.7801361225473832,
+      "auroc_std": 0.013789969292657843,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "steering_tta": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 65.02855100251477,
+      "total_time_s": 3.771655958145857,
+      "final_auroc": 0.7722649647374249,
+      "auroc_std": 0.010690577435644017,
+      "avg_uncertainty": 0.33554800779655064,
+      "steering_rate": 1.0
+    },
+    "dltta": {
+      "total_samples": 1856,
+      "total_batches": 58,
+      "avg_batch_time_ms": 350.2451380522087,
+      "total_time_s": 20.314218007028103,
+      "final_auroc": 0.7477692645991298,
+      "auroc_std": 0.025882199745326764,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    }
+  },
+  "gdph": {
+    "source": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 29.048691739638645,
+      "total_time_s": 2.1786518804728985,
+      "final_auroc": 0.7781544371351138,
+      "auroc_std": 0.03443770747066198,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "tent": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 77.22425336639087,
+      "total_time_s": 5.791819002479315,
+      "final_auroc": 0.6725620530331069,
+      "auroc_std": 0.025175993838704672,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "cotta": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 146.1225755016009,
+      "total_time_s": 10.959193162620068,
+      "final_auroc": 0.7524348129753221,
+      "auroc_std": 0.011996438251633566,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "sar": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 157.6746188600858,
+      "total_time_s": 11.825596414506435,
+      "final_auroc": 0.7508737866975489,
+      "auroc_std": 0.010861906027282172,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "eata": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 30.098308424154915,
+      "total_time_s": 2.257373131811619,
+      "final_auroc": 0.7506073974140093,
+      "auroc_std": 0.010979638684708873,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    },
+    "steering_tta": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 65.04868254065514,
+      "total_time_s": 4.878651190549135,
+      "final_auroc": 0.8112396876753544,
+      "auroc_std": 0.03755370786486987,
+      "avg_uncertainty": 0.3333174121379852,
+      "steering_rate": 1.0
+    },
+    "dltta": {
+      "total_samples": 2400,
+      "total_batches": 75,
+      "avg_batch_time_ms": 379.84794581929845,
+      "total_time_s": 28.488595936447382,
+      "final_auroc": 0.7007448453300541,
+      "auroc_std": 0.014180764924263544,
+      "avg_uncertainty": NaN,
+      "steering_rate": NaN
+    }
+  }
+}

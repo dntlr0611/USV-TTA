@@ -1,0 +1,97 @@
+====================================================================================================
+INTEGRATED TTA EVALUATION LOG
+Target: bus-bra
+Selected Methods: steering_tta
+Start Time: 2025-11-13 08:44:25
+====================================================================================================
+
+####################################################################################################
+# METHOD: SOURCE
+####################################################################################################
+Start time: 08:44:25
+
+[Configuration]
+  Source model - no adaptation
+[Batch   0] Size= 8, Acc=0.750, Prob=0.224
+[Batch   1] Size= 8, Acc=1.000, Prob=0.140
+[Batch   2] Size= 8, Acc=0.875, Prob=0.347
+[Batch  20] Size= 8, Acc=1.000, Prob=0.220
+[Batch  40] Size= 8, Acc=0.875, Prob=0.218
+[Batch  60] Size= 8, Acc=1.000, Prob=0.101
+[Batch  80] Size= 8, Acc=1.000, Prob=0.048
+[Batch 100] Size= 8, Acc=1.000, Prob=0.187
+[Batch 120] Size= 8, Acc=1.000, Prob=0.145
+[Batch 140] Size= 8, Acc=1.000, Prob=0.140
+[Batch 160] Size= 8, Acc=0.125, Prob=0.222
+[Batch 180] Size= 8, Acc=0.375, Prob=0.409
+[Batch 200] Size= 8, Acc=0.250, Prob=0.308
+[Batch 220] Size= 8, Acc=0.750, Prob=0.663
+
+--------------------------------------------------------------------------------
+[FINAL RESULTS]
+  AUROC: 0.7225
+  AUPRC: 0.5937
+  F1: 0.4202
+  ACCURACY: 0.7307
+  ECE: 0.1282
+
+[vs SOURCE]
+  auroc_diff: +0.0000
+  auprc_diff: +0.0000
+  f1_diff: +0.0000
+  accuracy_diff: +0.0000
+  ece_diff: +0.0000
+
+####################################################################################################
+# METHOD: STEERING_TTA
+####################################################################################################
+Start time: 08:44:35
+
+[Configuration]
+  Steering Strength: 0.06
+  Domain Shift Threshold: 0.45
+[Batch   0] Size= 8, Acc=0.750, Prob=0.224
+[Batch   1] Size= 8, Acc=1.000, Prob=0.140
+[Batch   2] Size= 8, Acc=0.875, Prob=0.347
+[Batch  20] Size= 8, Acc=1.000, Prob=0.220
+[Batch  40] Size= 8, Acc=0.875, Prob=0.218
+[Batch  60] Size= 8, Acc=1.000, Prob=0.101
+[Batch  80] Size= 8, Acc=1.000, Prob=0.048
+[Batch 100] Size= 8, Acc=1.000, Prob=0.187
+[Batch 120] Size= 8, Acc=1.000, Prob=0.145
+[Batch 140] Size= 8, Acc=1.000, Prob=0.140
+[Batch 160] Size= 8, Acc=0.125, Prob=0.222
+[Batch 180] Size= 8, Acc=0.375, Prob=0.409
+[Batch 200] Size= 8, Acc=0.250, Prob=0.308
+[Batch 220] Size= 8, Acc=0.750, Prob=0.663
+
+--------------------------------------------------------------------------------
+[FINAL RESULTS]
+  AUROC: 0.7225
+  AUPRC: 0.5937
+  F1: 0.4202
+  ACCURACY: 0.7307
+  ECE: 0.1282
+
+[vs SOURCE]
+  auroc_diff: +0.0000
+  auprc_diff: +0.0000
+  f1_diff: +0.0000
+  accuracy_diff: +0.0000
+  ece_diff: +0.0000
+
+====================================================================================================
+SINGLE METHOD ANALYSIS - STEERING_TTA
+====================================================================================================
+
+[Performance Summary]
+  AUROC: 0.7225 (vs Source: +0.0000)
+  AUPRC: 0.5937 (vs Source: +0.0000)
+  F1: 0.4202 (vs Source: +0.0000)
+  ACCURACY: 0.7307 (vs Source: +0.0000)
+  ECE: 0.1282 (vs Source: +0.0000)
+
+====================================================================================================
+Log file: results/ablations/abl4_strength_006/debug_logs/integrated_bus-bra_steering_tta_20251113_084425.txt
+End Time: 2025-11-13 08:45:31
+====================================================================================================
